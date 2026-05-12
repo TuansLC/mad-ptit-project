@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppPtitDemo</string>
+    <string name="student_name">Lưu Cung Tuấn</string>
+    <string name="student_mssv">B22DTCN040</string>
+    <string name="student_name_label">Họ tên: Lưu Cung Tuấn</string>
+    <string name="student_mssv_label">MSSV: B22DTCN040</string>
+</resources>

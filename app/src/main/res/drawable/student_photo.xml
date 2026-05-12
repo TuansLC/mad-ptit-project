@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="150dp"
+    android:viewportWidth="150"
+    android:viewportHeight="150">
+
+    <!-- Nền tròn -->
+    <path
+        android:fillColor="#D8C4F0"
+        android:pathData="M75,75 m-75,0 a75,75 0 1,0 150,0 a75,75 0 1,0 -150,0" />
+
+    <!-- Thân người -->
+    <path
+        android:fillColor="#7B5EA7"
+        android:pathData="M30,140 Q30,100 75,100 Q120,100 120,140 Z" />
+
+    <!-- Đầu người -->
+    <path
+        android:fillColor="#F5CBA7"
+        android:pathData="M75,45 m-25,0 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0" />
+
+</vector>
